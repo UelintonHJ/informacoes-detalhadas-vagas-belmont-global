@@ -1,0 +1,65 @@
+Descrição da Vaga
+
+Sobre a Posição
+
+Estamos em busca de um Senior Site Reliability Engineer (SRE) altamente motivado e experiente para integrar nossa equipe de engenharia. Esta posição oferece a oportunidade única de impulsionar a confiabilidade, a escalabilidade e a performance da nossa plataforma principal, com alto grau de autonomia e sentimento de dono (ownership).
+
+O candidato ideal dividirá seu tempo entre oferecer suporte operacional especializado para nossos sistemas críticos e liderar novos e desafiadores projetos de infraestrutura. Nossa filosofia prioriza encontrar o profissional certo, com mentalidade analítica, em vez de focar apenas no alinhamento exato com nossa stack atual. É fundamental ter a capacidade de antecipar problemas antes que eles ocorram e desenvolver soluções preventivas. Se você gosta de ambientes dinâmicos, de aplicar os princípios de Infrastructure as Code (IaC) e de ver o impacto direto do seu trabalho na produção, esta oportunidade é para você.
+
+O que você fará
+
+- Arquitetura e Construção: Projetar, implantar e manter uma infraestrutura altamente escalável e confiável no Google Cloud Platform (GCP), utilizando Kubernetes e ferramentas de Infraestrutura como Código (IaC).
+
+- Automação: Liderar a automação em todo o ciclo de vida de desenvolvimento de software (SDLC), utilizando IaC, Python e Bash para eliminar trabalho repetitivo (toil) e aumentar a eficiência operacional.
+
+- Infraestrutura como Código (IaC): Liderar e evoluir nossa infraestrutura declarativa utilizando Terraform para recursos em nuvem e Helm para a implantação de aplicações em Kubernetes.
+
+- Monitoramento e Observabilidade: Implementar e gerenciar soluções robustas de monitoramento, alerta e logging, garantindo visibilidade clara do sistema e identificação proativa de incidentes.
+
+- Confiabilidade e Performance: Definir, medir e garantir o cumprimento de Objetivos de Nível de Serviço (SLOs) e Indicadores de Nível de Serviço (SLIs). Participar do rodízio de sobreaviso (on-call), quando aplicável, e liderar análises pós-incidente (post-mortems) voltadas à melhoria contínua.
+
+- Colaboração: Trabalhar em estreita cooperação com os times de desenvolvimento de software, fornecendo orientação especializada em estratégias de deploy, escalabilidade e boas práticas nativas de nuvem (cloud-native).
+
+- Visão de Dono (Ownership): Assumir a responsabilidade integral dos projetos, desde a concepção até a operação em produção, incluindo a documentação e a transferência de conhecimento para o time.
+
+Requisitos e Experiência Profissional
+
+Stack Técnica Principal
+
+- Plataforma de Nuvem: 4+ anos de experiência prática com Google Cloud Platform (GCP) ou infraestrutura de nuvem equivalente.
+
+-  Orquestração de Contêineres: Domínio avançado em gerenciamento, dimensionamento e resolução de problemas em ambientes de produção Kubernetes.
+
+- Infraestrutura como Código: Profundo conhecimento em Terraform para gerenciamento de recursos em nuvem e Kubernetes.
+
+- Implantação (Deployment): Sólida experiência com Helm para empacotamento e implantação de aplicações em Kubernetes.
+
+- Linguagens de Programação / Scripting: Domínio de pelo menos uma linguagem de programação principal, preferencialmente Python, para automação e desenvolvimento de ferramentas internas.
+
+Ferramentas e Conceitos
+
+- CI/CD: Experiência na criação e manutenção de pipelines modernos de Integração e Entrega Contínuas.
+
+- Observabilidade: Experiência prática na implementação e gestão de ferramentas de monitoramento e logs.
+
+- Redes: Sólida compreensão dos protocolos TCP/IP, balanceamento de carga, DNS e arquitetura de rede nativa em Kubernetes.
+
+- Sistemas Operacionais: Forte domínio de linha de comando (CLI) e experiência com ambientes Linux.
+
+Habilidades Interpessoais e Fit Cultural
+
+- Alto Sentimento de Dono: Capacidade comprovada de conduzir a resolução de um problema de ponta a ponta — da investigação às medidas preventivas.
+
+- Mentalidade de Time Ágil: Facilidade para atuar como generalista e transitar com agilidade entre tickets de suporte, redução de toil operacional e projetos de longo prazo.
+
+- Adaptabilidade: Histórico comprovado de rápida aprendizagem e aplicação de novas tecnologias. Experiência equivalente em outras nuvens (AWS/Azure) ou ferramentas similares será muito valorizada.
+
+- Comunicação: Excelente comunicação verbal e escrita para elaboração de documentações técnicas e alinhamento com stakeholders não técnicos.
+
+Diferenciais (Nice to Have)
+
+- Familiaridade com tecnologias de Service Mesh (ex: Istio).
+
+- Experiência com boas práticas de segurança em ambientes de nuvem e contêineres (ex: hardening, gestão de segredos).
+
+- Certificações oficiais GCP ou Kubernetes (ex: CKAD, CKA, Professional Cloud DevOps Engineer).

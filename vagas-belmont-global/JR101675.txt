@@ -1,0 +1,63 @@
+Descrição da Vaga
+
+O Departamento
+
+A área de HR Information Systems (HRIS) integra o HR Services e é responsável pelo ecossistema tecnológico de RH da Belmont Global — incluindo Workday, Phenom, Peoplefluent e as capacidades de automação e Inteligência Artificial desenvolvidas em torno dessas plataformas. A equipe suporta a função global de Recursos Humanos e atua em parceria próxima com o time de Finance Systems (responsável pelas integrações), bem como com Tecnologia, Finanças e as áreas de controle da empresa.
+
+Sobre a Posição
+
+Como Senior HRIS Analyst, você terá um papel central no suporte e na evolução da plataforma Workday e do ecossistema de tecnologia de RH da Belmont Global. A função concentra-se em entregar soluções tecnológicas de alta qualidade para RH, assegurar a integridade dos sistemas e impulsionar a melhoria contínua em colaboração com stakeholders globais de RH e TI. Você será responsável pelo levantamento de requisitos, desenho, construção e implantação de soluções de RH na aplicação Workday HCM. Esta posição contribui de forma relevante para otimizar o uso do Workday, superar as expectativas dos usuários e gerar resultados de negócio para todas as áreas de Recursos Humanos.
+
+Atribuições e Responsabilidades
+
+- Prestar suporte a usuários finais por meio de diagnóstico de falhas, correção de incidentes, atendimento a solicitações tecnológicas e de processos e gestão de ocorrências críticas, com registro em ServiceNow ou JIRA.
+
+- Apoiar especialistas de negócio para garantir a integridade dos dados, a qualidade no desenho de alterações do sistema, a criação de relatórios, a interpretação de fluxos de dados e a resolução de problemas em processos de negócio.
+
+- Configurar, ajustar, testar e definir a segurança de processos de negócio e fluxos de trabalho no Workday conforme os requisitos de negócio.
+
+- Executar manutenções de rotina no sistema, incluindo auditorias de dados e configurações.
+
+- Identificar proativamente oportunidades para ampliar funcionalidades do sistema e aprimorar processos de negócio de RH por meio de automação, otimização e inovação.
+
+- Configurar e aprimorar processos de negócio, relatórios, dashboards e campos calculados (calculated fields) no Workday.
+
+- Gerenciar mudanças no sistema Workday e na segurança, garantindo documentação adequada, registro de evidências de testes e implantação segura em produção.
+
+- Sustentar a integridade dos dados e a segurança do sistema por meio da manutenção de hierarquias organizacionais, perfis de usuário e controles de acesso.
+
+- Apoiar e mentorar outros membros do time, estimulando a troca de conhecimento e a colaboração.
+
+- Atuar em parceria com a equipe de Finance Systems, responsável pelas integrações, no desenho, nos testes e na manutenção de integrações do Workday, colaborando com RH, Tecnologia e Finanças em campos de dados compartilhados.
+
+- Gerenciar solicitações de mudança no sistema, abrangendo testes, documentação e deploy em produção.
+
+- Participar de revisões de releases do Workday, avaliar impactos e apoiar a adoção de novas funcionalidades.
+
+- Suportar o ecossistema ampliado de tecnologia de RH, incluindo Phenom e Peoplefluent, por meio de ajustes contínuos de configuração, desenvolvimento, gestão de releases e implantação de novas ferramentas.
+
+- Apoiar iniciativas de treinamento e comunicação associadas a mudanças em sistemas de RH e processos.
+
+- Contribuir para a conformidade regulatória e prontidão para auditorias, mantendo a documentação atualizada e apoiando os controles internos.
+
+Principais Requisitos
+
+- Indispensável: experiência prática comprovada nos módulos Workday Security, Core HCM e Benefits.
+
+- Desejável: experiência nos módulos Workday Performance, Time & Absence e Advanced Compensation.
+
+- Experiência com outras tecnologias de RH, como Phenom, Peoplefluent, ServiceNow ou plataformas equivalentes, é altamente desejável.
+
+- Familiaridade com EIBs (Enterprise Interface Builders), campos calculados (calculated fields) e ferramentas de relatórios do Workday.
+
+- Sólido conhecimento de processos de RH e boas práticas de governança e gestão de dados.
+
+- Experiência no suporte a sistemas de RH na operação contínua do dia a dia (BAU).
+
+- Excelente capacidade analítica e de resolução de problemas, com atenção meticulosa aos detalhes.
+
+- Fortes habilidades de comunicação e relacionamento interpessoal, com facilidade para atuar com stakeholders de diferentes níveis hierárquicos.
+
+- Domínio do pacote Microsoft Office; experiência com ferramentas como Power BI, JIRA ou SharePoint é um diferencial.
+
+- Certificação Workday é desejável, mas não obrigatória.

@@ -1,0 +1,61 @@
+Descrição da Vaga
+
+A Oportunidade
+
+Se você gosta de aplicar suas habilidades quantitativas e de Machine Learning em problemas do mundo real, desenvolver análises e ferramentas em código de nível de produção e trabalhar em um ambiente dinâmico com retornos imediatos e tangíveis, o nosso Programa de Estágio de Verão é ideal para você.
+
+Na Belmont Global, construímos processos de investimento sistemáticos e discricionários baseados na análise rigorosa de um vasto universo de dados — como preços de ativos, indicadores macroeconômicos, notícias, relatórios de sell-side e sinais de negociação. Transformar esses dados em insights acionáveis é o pilar da nossa estratégia de atuação. Estamos em busca da próxima geração de Portfolio Managers e Quants por meio do nosso programa de estágio: profissionais motivados a expandir as fronteiras de pesquisa e engenharia no mercado de investimentos global macro.
+
+Visão Geral e Responsabilidades
+
+Trata-se de um estágio altamente seletivo com duração de 10 semanas na Belmont Global Macro Ventures (BGMV), o primeiro fundo de macro venture do mundo — uma nova categoria de investimentos que une análise macroeconômica e geoestratégica ao investimento em deep tech. Apoiamos empresas nas quais a inovação científica encontra relevância de impacto nacional — em setores como energia, inteligência artificial, setor aeroespacial, computação quântica e tecnologia agrícola.
+
+A tese é direta: a tecnologia tornou-se o principal eixo da competição geopolítica, e as empresas definidoras desta era serão aquelas posicionadas ao longo das grandes correntes macroeconômicas: a transição energética, a soberania computacional, a infraestrutura orbital, a defesa e a segurança alimentar, entre outras.
+
+Identificar essas empresas exige profundidade técnica e julgamento macroeconômico em igual medida. Começamos com as transformações estruturais — onde políticas públicas, demanda, capital e necessidade estratégica convergem — para então trabalhar de baixo para cima (bottom-up), testando a ciência, a engenharia e o modelo de negócios. Nem uma narrativa macroeconômica convincente nem um resultado laboratorial elegante são suficientes de forma isolada.
+
+Membros da equipe já estiveram envolvidos em ventures que redefiniram o acesso à órbita terrestre, os rumos da energia de fusão e a computação global. Nossa ambição é financiar as tecnologias das quais depende o próximo capítulo da civilização e identificá-las antes que sua relevância se torne consenso no mercado.
+
+Esse trabalho exige duas qualidades que raramente coincidem: o rigor para estar certo e a imaginação para chegar cedo. Os modelos de linguagem tornaram a análise abundante e a imaginação decisiva — desde que combinada com a disciplina para testar, verificar e revisar hipóteses.
+
+Um histórico acadêmico excepcional deve ser apenas o ponto de partida, não a característica mais interessante sobre você. Estamos interessados na pergunta que você não conseguiu deixar de lado, no modelo que desenvolveu para testá-la e nas conexões interdisciplinares que sua formação não o ensinou a ver. É essencial demonstrar interesse genuíno por investimentos e pelas consequências comerciais do progresso científico.
+
+Você se juntará à equipe de investimentos em Nova York, trabalhando diretamente com os sócios da BGMV e com o Cientista-Chefe Fundador em casos reais: interrogando teses técnicas, mapeando indústrias, avaliando startups, analisando demonstrações financeiras e identificando oportunidades de investimento. As perguntas vão além de saber se uma tecnologia funciona: Qual o seu custo em escala? Qual gargalo ela remove ou cria? Por que este é o momento certo? Quem captura o valor no final das contas? Espera-se que você conecte evidências técnicas a um julgamento de investimento sólido, e não apenas descreva uma tecnologia.
+
+O programa é iniciado com uma semana de treinamento intensivo da Belmont Global em mercados financeiros e programação: na BGMV, a vertente macroeconômica da função não é opcional. O treinamento prático em Venture Capital acontece na sequência, complementado por um programa de mentoria, palestras e interação direta com fundadores, cientistas e investidores macroeconômicos que moldam esses setores.
+
+O estágio é um processo de via dupla: estamos avaliando você, e você deve nos avaliar. Seu objetivo principal é identificar os talentos que contrataremos, efetivando os estagiários de melhor desempenho em nosso Programa de Trainee (Graduate Program) de 2028.
+
+Requisitos e Qualificações
+
+- Estudante no penúltimo ano de graduação ou no primeiro ano de mestrado, com conclusão prevista até julho de 2028.
+
+- Matriculado em bacharelado ou mestrado em Engenharia, Ciência da Computação, Física, Matemática, Finanças, Economia ou outra disciplina técnica.
+
+- Evidência de pensamento original — um projeto, artigo, protótipo, empresa ou argumento que não existia até você criá-lo.
+
+- Profundidade técnica para desmembrar uma tese desde os seus primeiros princípios (first principles), aliada ao discernimento para avaliar o seu real impacto.
+
+- Experiência prévia adquirida por meio de pesquisas, projetos independentes, startups ou estágios anteriores; experiência no mercado financeiro é bem-vinda, mas não obrigatória.
+
+- Fluência em programação e modelagem financeira (incluindo Excel), com discernimento analítico para utilizar ferramentas de IA de forma crítica.
+
+- Autonomia e proatividade para conduzir uma questão de ponta a ponta em uma equipe enxuta, aliadas à humildade para ser corrigido e mantido sob os mais altos padrões de exigência.
+
+- Rigor, discrição e postura profissional: nosso trabalho envolve empresas de relevância nacional e é conduzido com o devido nível de sigilo e responsabilidade.
+
+- Espírito empreendedor.
+
+- Excelente capacidade de comunicação escrita e verbal em inglês.
+
+Remuneração e Benefícios
+
+A remuneração para este programa de estágio é baseada em um salário anualizado de US$ 150.000, proporcional (pro-rated) à duração de 10 semanas do programa. Todos os estagiários também recebem auxílio-moradia (housing stipend) e bônus por conclusão do estágio (completion bonus).
+
+Por que escolher esta oportunidade?
+
+Esta é uma oportunidade única de vivenciar o dia a dia de uma das empresas líderes globais na vanguarda do macro trading. Na Belmont Global, acreditamos que o futuro dos investimentos está na interseção entre profundo conhecimento de mercado e tecnologia de ponta. Em um setor transformado pela IA e pela automação, você verá na prática como LLMs, recuperação de dados e sistemas baseados em agentes são aplicados no front-office de um dos maiores hedge funds globais — onde precisão, robustez e velocidade são fundamentais.
+
+Estagiários com desempenho de destaque são considerados para o nosso Programa de Trainee (Graduate Program) no ano seguinte. Nossas trajetórias de longo prazo incluem posições como Analista, Quant e Portfolio Manager.
+
+Atenção: Cada candidato pode submeter apenas uma candidatura para o Programa de Estágio de Verão globalmente. Incentivamos que você se aplique para a vaga e a região que melhor se alinhem às suas habilidades, experiências e interesses.

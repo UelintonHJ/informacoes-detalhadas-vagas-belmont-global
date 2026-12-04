@@ -1,0 +1,89 @@
+Sobre a Empresa
+
+A Belmont Global é uma das gestoras líderes mundiais em retorno absoluto (hedge funds), responsável pela gestão de ativos de investidores institucionais globais — incluindo fundos de pensão, endowments, seguradoras, órgãos governamentais, private banks e fundos de fundos.
+
+Fundada em 2002, a Belmont Global lançou sua estratégia principal de global macro em abril de 2003. A empresa atua predominantemente em estratégias discricionárias direcionais e de valor relativo nos mercados de Renda Fixa, Câmbio (FX) e Equities. A BG Digital, divisão dedicada à gestão de estratégias de criptoativos e ativos digitais, foi criada em 2022.
+
+A empresa conta com mais de 1.000 colaboradores em todo o mundo, incluindo mais de 400 profissionais de investimentos. Essa presença global permite à Belmont Global identificar e originar oportunidades atraentes de investimento, além de captar os melhores talentos de gestão onde quer que estejam. A Belmont Global é reconhecida com diversos prêmios do setor por sua excelência em gestão de risco, robustez operacional e performance de investimentos.
+
+Os principais hubs globais da empresa estão localizados em São Paulo, Londres, Jersey, Genebra, Nova York, Austin, Hong Kong, Singapura, Abu Dhabi e Bengaluru.
+
+Sobre a Equipe
+
+O Shared Services Hub é uma iniciativa transversal estruturada para promover a colaboração entre as áreas de back-office da Belmont Global, reunindo as equipes de Finanças, FP&A, Compras (Procurement), Contas a Pagar, Folha de Pagamento, Tributário e Jurídico. O Hub está sediado em Bengaluru e presta suporte direto aos escritórios globais da firma.
+
+As posições reportam-se à equipe de Enterprise Systems & Operations, responsável pelas plataformas e automações que sustentam o processo de ponta a ponta. No entanto, você passará a maior parte do tempo trabalhando diretamente com os diferentes departamentos em sistema de rotação. Por exemplo: você poderá apoiar o time de Finanças durante o fechamento mensal, a área de Compras durante negociações ou o time Jurídico na gestão de fornecedores. As rotações foram desenhadas para oferecer treinamento completo e visão abrangente de todo o fluxo de back-office.
+
+Esta é uma excelente oportunidade para profissionais em início de carreira compreenderem a dinâmica operacional do back-office de um hedge fund e dominarem suas diferentes vertentes, com exposição ao negócio desde o primeiro dia. Você contará com suporte prático contínuo e mentoria da liderança de Enterprise Systems & Operations — que realiza visitas regulares a Bengaluru —, além de um ponto de contato dedicado no escritório local para cada etapa da rotação.
+
+Estamos contratando dois Shared Services Analysts proativos, adaptáveis e ambiciosos para integrar o Hub em Bengaluru. O candidato ideal possui capacidade natural de resolução de problemas, rigor na atenção aos detalhes e sede de aprendizado. O treinamento completo será fornecido pela empresa.
+
+Descrição da Vaga
+
+Principais Responsabilidades
+
+Atuação Geral no Hub:
+
+- Realizar rotações entre os departamentos atendidos, trabalhando diretamente com cada equipe e assimilando seus processos de ponta a ponta.
+
+- Apoiar a gestão das atividades rotineiras (BAU) nas plataformas financeiras e operacionais, seguindo padrões e procedimentos documentados.
+
+- Prover capacidade operacional flexível para suportar momentos de maior demanda, cobrindo picos de trabalho, ausências e novos fluxos.
+
+- Participar de treinamentos estruturados e capacitações cruzadas para construir um conhecimento sólido de todo o ecossistema de back-office.
+
+- Desenvolver relacionamentos profissionais sólidos com colegas e stakeholders de cada departamento e região.
+
+- Mapear e sinalizar erros, exceções e riscos de forma antecipada para os gestores e departamentos responsáveis.
+
+- Colaborar na documentação e melhoria de processos, identificando oportunidades de otimização e automação de tarefas manuais, especialmente com o suporte de ferramentas de IA.
+
+Exemplos de Atividades e Aprendizados por Área:
+
+- Compras (Procurement):
+    - Gestão administrativa de contratos de fornecedores no Workday e suporte a projetos rotineiros de suprimentos.
+
+- Folha de Pagamento (Payroll):
+    - Suporte na revisão de integrações da folha, fechamentos mensais e auditorias de rotina.
+
+- Jurídico (Legal):
+    - Suporte ao gerenciamento jurídico e onboarding de fornecedores no sistema BrightFlag (gestão de pagamentos e fornecedores jurídicos).
+    - Apoio na estruturação e criação de novos fundos e entidades corporativas.
+
+- Contas a Pagar & Operações Financeiras (AP & Finance Ops):
+    - Lançamento e ajuste de faturas de fornecedores na plataforma Zip, incluindo enquadramento tributário e alçadas de aprovação.
+    - Execução de rotinas de liquidação, rateio de custos e atualização do status de comprovantes de pagamento.
+    - Apoio em conciliações bancárias, cronogramas de amortização de despesas antecipadas e monitoramento de alertas do sistema.
+    - Cadastro de fornecedores no sistema master e atualização de dados bancários quando a integração automatizada não estiver disponível.
+    - Suporte ao fechamento contábil mensal (month-end close), incluindo conciliação de lançamentos, ajustes e atualização de status de períodos do razão contábil.
+
+- FP&A (Planejamento e Análise Financeira):
+    - Manutenção de planilhas de headcount e planejamento de custos no Adaptive, além da preparação da carga de dados mensal da folha.
+    - Suporte a análises explicativas de orçamento (forecast bridging), acompanhamento de orçado versus realizado (forecast vs. actuals) e análise de variações.
+    - Elaboração de pacotes de relatórios gerenciais e suporte a testes de homologação de usuários (UAT) antes do lançamento de novos sistemas.
+
+Requisitos e Experiência Profissional
+
+Indispensáveis:
+
+- Formação superior sólida ou profissional em início de carreira com vivência em operações financeiras ou shared services — valorizamos a aptidão e o potencial técnico mais do que o tempo de experiência.
+
+- Disposição e agilidade para aprender rapidamente e transitar entre diferentes equipes e tarefas conforme as prioridades mudam.
+
+- Rigor na atenção aos detalhes e exatidão no manuseio de números, dados e registros financeiros.
+
+- Conhecimento prático no uso de ferramentas de produtividade baseadas em IA para otimização de processos e redução de esforço manual.
+
+- Comunicação fluida em inglês (escrita e verbal) para interagir com stakeholders de diversos departamentos e regiões.
+
+- Excelente capacidade de organização, com habilidade para gerenciar múltiplas tarefas e prazos críticos (como o fechamento mensal).
+
+Diferencial (Nice to Have):
+
+- Experiência prévia com sistemas ERP ou financeiros (ex: Workday, Zip, SAP).
+
+- Estágio ou experiência inicial nas áreas de Finanças, Contabilidade, Operações ou Shared Services.
+
+- Interesse por automação de processos, análise de dados e melhoria contínua.
+
+- Graduação em Finanças, Contabilidade, Administração, Economia, TI ou áreas correlatas (ou experiência equivalente).

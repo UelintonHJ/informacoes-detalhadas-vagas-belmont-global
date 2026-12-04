@@ -1,0 +1,49 @@
+Descrição da Vaga
+
+A Oportunidade
+
+Se você gosta de aplicar suas habilidades quantitativas e de Machine Learning em problemas do mundo real, desenvolver análises e ferramentas em código de nível de produção e trabalhar em um ambiente dinâmico com retornos imediatos e tangíveis, o nosso Programa de Estágio é ideal para você.
+
+Na Belmont Global, construímos processos de investimento sistemáticos e discricionários baseados na análise rigorosa de um vasto universo de dados — como preços de ativos, indicadores macroeconômicos, notícias, relatórios de sell-side e sinais de negociação.
+
+Transformar esses dados em insights acionáveis é o pilar da nossa estratégia de atuação. Estamos em busca da próxima geração de Portfolio Managers e Quants por meio do nosso programa de estágio: profissionais motivados a expandir as fronteiras de pesquisa e engenharia no mercado de investimentos global macro.
+
+Local da vaga: Tel Aviv.
+
+Visão Geral e Responsabilidades
+
+Você trabalhará diretamente com os nossos times de front-office, gerando impacto imediato em uma série de projetos:
+
+- Construção de pipelines para extração e análise de dados, criação de modelos e sinais de negociação, oferecendo suporte direto à tomada de decisão dos Portfolio Managers.
+
+- Desenvolvimento de sinais de trading sistemáticos a partir da extração de padrões estatisticamente robustos em séries temporais complexas e dados não estruturados (ex: artigos de notícias, relatórios de pesquisa e redes sociais como o X/Twitter), aplicando métodos estatísticos, Machine Learning e Processamento de Linguagem Natural (NLP), além de dar suporte ao pod de investimento em pesquisas e análises.
+
+- Uso de LLMs de ponta para desenvolvimento de código e pesquisa, compreendendo como essas ferramentas interagem com as fontes de dados subjacentes e alavancando a stack completa de IA para criar ferramentas, conduzir pesquisas e gerar ideias de operações (trade ideas).
+
+Requisitos e Qualificações
+
+- Cursando graduação ou pós-graduação em Matemática, Física, Ciência da Computação, Estatística ou Engenharia (idealmente com ênfase em processamento de sinais).
+
+- Experiência prática ou acadêmica em pesquisa estatística e análise de séries temporais.
+
+- Experiência prática com Machine Learning (ex: regressão, árvores de decisão, redes neurais).
+
+- Domínio de programação em Python.
+
+- Sólidas habilidades matemáticas, quantitativas e de resolução de problemas.
+
+- Domínio técnico em ferramentas como Excel, VBA ou R.
+
+- Forte interesse pelo mercado financeiro, operações (trading) e produtos financeiros.
+
+- Experiência prévia no mercado financeiro é um diferencial, mas não um requisito obrigatório.
+
+- Capacidade de trabalhar tanto de forma autônoma quanto colaborativa em equipe.
+
+- Mentalidade empreendedora.
+
+- Fluência escrita e verbal em inglês.
+
+Por que escolher esta oportunidade?
+
+Esta é uma oportunidade única de vivenciar o dia a dia de uma das gestoras líderes globais na vanguarda do macro trading. Na Belmont Global, acreditamos que o futuro dos investimentos está na interseção entre profundo conhecimento de mercado e tecnologia de ponta. Em um setor transformado pela IA e pela automação, você verá na prática como LLMs, recuperação de dados e sistemas baseados em agentes são aplicados no front-office de um dos maiores hedge funds globais — onde precisão, robustez e velocidade são fundamentais.

@@ -1,0 +1,49 @@
+Descrição da Vaga
+
+A Oportunidade
+
+Se você gosta de aplicar suas habilidades quantitativas e de Machine Learning em problemas do mundo real, desenvolver análises e ferramentas em código de nível de produção e trabalhar em um ambiente dinâmico com retornos imediatos e tangíveis, o nosso Programa de Estágio é ideal para você.
+
+Na Belmont Global, construímos processos de investimento sistemáticos e discricionários baseados na análise rigorosa de um vasto universo de dados — como preços de ativos, indicadores macroeconômicos, notícias, relatórios de sell-side e sinais de negociação.
+
+Transformar esses dados em insights acionáveis é o pilar da nossa estratégia de atuação. Estamos em busca da próxima geração de Portfolio Managers e Quants por meio do nosso programa de estágio: profissionais motivados a expandir as fronteiras de pesquisa e engenharia no mercado de investimentos global macro.
+
+Localidade: Esta posição pode ser alocada nos escritórios de Abu Dhabi, Genebra ou Londres.
+
+Visão Geral e Responsabilidades
+
+Você trabalhará diretamente com a nossa equipe de front-office, gerando impacto imediato em uma série de projetos:
+
+- Construção de pipelines para extração e análise de dados, criação de modelos e sinais de negociação, oferecendo suporte direto à tomada de decisão dos Portfolio Managers.
+
+- Integração de Inteligência Artificial aos nossos sistemas analíticos, bem como criação de novas ferramentas baseadas em IA utilizando os LLMs mais avançados e fluxos de agentes.
+
+- Contribuição para a nossa biblioteca principal de analytics, utilizada por Quants e PMs em toda a empresa para pesquisa, operações e gestão de risco.
+
+- Os estagiários contarão com palestras exclusivas, programa de mentoria, eventos de integração e convivência com algumas das mentes mais respeitadas e talentosas do setor.
+
+- O programa foi desenhado para oferecer uma formação de alto valor sobre o funcionamento de um hedge fund multi-estratégia e seu ambiente regulatório, servindo como uma via de mão dupla para avaliar a afinidade mútua entre o estagiário e a Belmont Global.
+
+- O objetivo do nosso programa de estágio é efetivar os estagiários de melhor desempenho em nosso Programa de Trainee (Graduate Program) de 2028.
+
+Requisitos e Qualificações
+
+- Estudante no penúltimo ano de graduação/mestrado ou doutorando em uma universidade reconhecida — com conclusão prevista até julho de 2028.
+
+- Sólida capacidade matemática, quantitativa e de resolução de problemas, além de domínio de ferramentas técnicas (Excel, VBA, R, técnicas de IA e ML).
+
+- Interesse e paixão demonstrados pelo mercado financeiro, operações (trading) e produtos financeiros.
+
+- Capacidade de trabalhar tanto de forma autônoma quanto colaborativa em equipe.
+
+- Espírito empreendedor.
+
+- Fluência escrita e verbal em inglês.
+
+Por que escolher esta oportunidade?
+
+Esta é uma oportunidade única de vivenciar o dia a dia de uma das empresas líderes globais na vanguarda do macro trading. Na Belmont Global, acreditamos que o futuro dos investimentos está na interseção entre profundo conhecimento de mercado e tecnologia de ponta. Em um setor transformado pela IA e pela automação, você verá na prática como LLMs, recuperação de dados e sistemas baseados em agentes são aplicados no front-office de um dos maiores hedge funds globais — onde precisão, robustez e velocidade são fundamentais.
+
+Estagiários com desempenho de destaque são considerados para o nosso Programa de Trainee (Graduate Program) no ano seguinte. Nossas trajetórias de longo prazo incluem posições como Analista, Quant e Portfolio Manager.
+
+Atenção: Cada candidato pode submeter apenas uma candidatura para os Programas de Estágio globalmente. Incentivamos que você se aplique para a vaga e a região que melhor se alinhem às suas habilidades, experiências e interesses.

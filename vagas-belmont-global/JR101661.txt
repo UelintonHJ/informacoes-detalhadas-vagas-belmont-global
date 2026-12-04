@@ -1,0 +1,57 @@
+Descrição da Vaga
+
+Sobre a Posição
+
+Nossa equipe de Middle Office Applications em Bengaluru desenvolve e opera o serviço de operações (trade service), ferramentas de cálculo e pipelines de dados dos quais o nosso negócio depende diariamente.
+
+Estamos em busca de um engenheiro prático (hands-on), com 5 ou mais anos de experiência, que goste de trabalhar próximo ao negócio e assuma a responsabilidade dos problemas do início até a resolução final.
+
+Principais Responsabilidades
+
+- Colaborar com engenheiros e usuários de negócios para transformar requisitos analíticos e operacionais em softwares bem especificados e testáveis.
+
+- Desenvolver e testar aplicações, APIs, ferramentas de cálculo e pipelines de dados utilizando Python, Java, C++ ou linguagens similares adotadas pela equipe.
+
+- Evoluir e manter o serviço corporativo de trades responsável por fornecer dados de operações em tempo real.
+
+- Garantir a precisão de cálculos financeiros e relatórios, aplicando a compreensão dos conceitos financeiros subjacentes.
+
+- Suportar a troca de dados com fornecedores terceiros, assegurando exatidão, confiabilidade e pontualidade na entrega.
+
+- Validar dados, investigar divergências e tratar com rigor dados ausentes ou desatualizados (stale inputs).
+
+- Utilizar assistentes de codificação baseados em IA homologados para desenvolver, testar e aprimorar softwares, responsabilizando-se pela validação técnica dos resultados gerados.
+
+- Participar de revisões de código (code reviews), testes automatizados e implantações, elaborando documentações que facilitem a operação e a manutenção dos sistemas.
+
+- Otimizar processos agendados e a performance das aplicações; utilizar soluções de logging e monitoramento para investigar falhas e reduzir intervenções manuais.
+
+- Prestar suporte em ambiente de produção, colaborando com as equipes de plataforma e SRE para diagnosticar e resolver incidentes de forma eficiente.
+
+Requisitos e Experiência Profissional
+
+Indispensáveis:
+
+- 5+ anos de experiência profissional prática em desenvolvimento Java ou Python, com forte domínio de programação em uma ou mais linguagens como Python, Java, C++ ou similares.
+
+- Familiaridade com SQL e bancos de dados relacionais, acompanhada de rigor na análise da qualidade dos dados.
+
+- Sólida capacidade analítica, de diagnóstico e de resolução de problemas, com abordagem disciplinada para depuração (debugging) e testes — incluindo precisão numérica, tratamento de cenários de exceção (edge cases) e reprodutibilidade.
+
+- Experiência com ferramentas de agendamento de tarefas e orquestração (ex: Apache Airflow).
+
+- Comunicação clara, perfil colaborativo e disposição para assumir a responsabilidade total dos problemas até a sua solução.
+
+- Facilidade para lidar com grandes volumes de dados financeiros.
+
+- Experiência com ferramentas de desenvolvimento e observabilidade (ex: Visual Studio, IntelliJ, PyCharm, GitHub, DataDog, etc.).
+
+- Domínio na utilização de ferramentas de IA para programação, com capacidade de verificação e validação independente do código gerado.
+
+Diferencial (Nice to Have):
+
+- 3+ anos de experiência profissional em áreas relevantes do mercado financeiro.
+
+- Experiência com infraestrutura AWS.
+
+- Experiência com desenvolvimento de web services.

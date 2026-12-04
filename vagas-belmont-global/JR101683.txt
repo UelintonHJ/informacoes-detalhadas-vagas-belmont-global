@@ -1,0 +1,57 @@
+Descrição da Vaga
+
+O Departamento
+
+A equipe de Segurança da Informação é responsável por proteger a infraestrutura, a propriedade intelectual e os ativos digitais da empresa. O time possui um amplo escopo de atuações e lidera projetos em diversas verticais de segurança (IAM, GRC, Cloud Security, Application Security, Detecção e Resposta, entre outras).
+
+Atualmente, o departamento encontra-se em uma fase de expansão e construção de capacidade (build phase).
+
+Nesta posição, você terá a oportunidade de atuar em projetos variados com base no seu conjunto de habilidades, experiência prévia, objetivos de carreira e nas prioridades estratégicas da equipe.
+
+Sobre a Posição
+
+A Belmont Global busca um Purple Team Lead com perfil hands-on para estruturar e liderar nossa capacidade interna de detecção de ameaças (insider threat). Você combinará técnicas de segurança ofensiva e defensiva para identificar, simular e mitigar riscos internos, protegendo a propriedade intelectual de trading, dados de clientes e sistemas críticos.
+
+Principais Atribuições e Responsabilidades
+
+- Liderar exercícios de Purple Team que simulem ataques internos e externos, convertendo os aprendizados obtidos em regras de detecção operacionais em ambiente de produção.
+
+- Desenvolver e aprimorar casos de uso de ameaças internas (insider threat), tais como exfiltração de dados, uso indevido de privilégios, acessos atípicos a sistemas de trading e gestão de riscos associados a colaboradores em desligamento.
+
+- Criar e evoluir conteúdos de detecção em ferramentas de SIEM, EDR, DLP e UEBA, alinhados à matriz MITRE ATT&CK.
+
+- Colaborar com as áreas de RH, Jurídico, Compliance e lideranças corporativas na condução de investigações e na definição de critérios para enquadramento de usuários de alto risco (high-risk users).
+
+- Mapear a cobertura das detecções, reportar lacunas de segurança (gaps) a stakeholders sêniores e direcionar os planos de remediação.
+
+- Mentorar engenheiros e analistas das frentes de Red Team, Blue Team e SOC.
+
+Requisitos e Experiência Profissional
+
+Indispensáveis:
+
+- 8+ anos de experiência em operações de segurança (SecOps), engenharia de detecção (detection engineering) ou Red Team, incluindo liderança de equipes ou programas de segurança.
+
+- Experiência prática (hands-on) na operação de ferramentas como Splunk/Sentinel, CrowdStrike/Defender, bem como plataformas de DLP e UEBA.
+
+Diferenciais (Nice to Have):
+
+- Experiência prévia no segmento de serviços financeiros ou mesas de negociação (trading).
+
+- Histórico profissional voltado para investigações de segurança ou perícia digital (digital forensics).
+
+Habilidades Técnicas e Conhecimentos
+
+Indispensáveis:
+
+- Domínio de scripting (Python ou PowerShell) e experiência com metodologias de Detection-as-Code.
+
+- Profundo conhecimento de técnicas de ataque em ambientes Windows/AD, Entra ID, Microsoft 365 e infraestrutura em nuvem (Azure/AWS).
+
+- Compreensão das normas regulatórias, jurídicas e de privacidade que regem o monitoramento de ameaças internas (ex: obrigações FCA e regras do GDPR).
+
+- Elevado nível de discrição, maturidade de julgamento e postura firme para realizar apresentações executivas a stakeholders sêniores.
+
+Diferenciais (Nice to Have):
+
+- Certificações reconhecidas na área, tais como OSCP, GCIH, GCFA, GDAT ou CRTO.

@@ -1,0 +1,109 @@
+Descrição da Vaga
+
+Principais Atribuições e Responsabilidades
+
+- Atuar como suporte de primeira linha para solicitações operacionais de rede e segurança, gerenciando e resolvendo chamados no ServiceNow de acordo com os SLAs estabelecidos.
+
+- Criar, alterar e remover regras de firewall no Palo Alto NGFW via Panorama e Strata Cloud Manager (SCM), seguindo requisições de mudança aprovadas e a política de segurança da empresa.
+
+- Administrar e dar suporte às políticas do Zscaler ZIA e ZPA, incluindo solicitações de acesso a URLs/aplicações, exceções de políticas e diagnóstico de problemas de conectividade dos usuários.
+
+- Registrar, acompanhar e conduzir mudanças no fluxo de Change Management do ServiceNow, garantindo documentação precisa, aprovações e rastreabilidade de auditoria para todas as alterações de rede e firewall.
+
+- Monitorar alertas de rede e segurança, realizando a triagem de incidentes e os escalando para engenheiros sêniores quando forem necessárias investigações aprofundadas ou alterações arquitetônicas.
+
+- Revisar e aprimorar proativamente a estrutura de monitoramento e alertas de rede baseada em SNMP, trabalhando com os engenheiros sêniores para aumentar a visibilidade, reduzir alarmes falsos (noise) e maturar a cobertura de alertas em toda a infraestrutura.
+
+- Executar revisões periódicas de acesso, limpeza de regras (rule clean-up) e tarefas de manutenção operacional nos ambientes Palo Alto e Zscaler para manter uma base de políticas enxuta e auditável.
+
+- Apoiar a resposta a incidentes de segurança e rede, coletando dados de diagnóstico e auxiliando engenheiros sêniores na resolução.
+
+- Manter a documentação técnica atualizada, incluindo configurações de rede, conjuntos de regras de firewall e procedimentos operacionais padrão (SOPs).
+
+- Interagir com as equipes globais de engenharia de rede, usuários de negócios e outros times de tecnologia para alinhar solicitações e fornecer status claros sobre o progresso.
+
+- Auxiliar na resolução de problemas básicos de rede (conectividade, roteamento, VPN, DNS) usando ferramentas de diagnóstico padrão, escalando cenários complexos para engenheiros sêniores.
+
+- Participar de escala de turnos ou sobreaviso (on-call), fornecendo cobertura de suporte regional fora do horário comercial, conforme necessário.
+
+Condições Especiais de Trabalho
+
+- Local de atuação: escritório de Bengaluru, com escala de turnos a definir (incluindo a necessidade de cobrir horários estendidos para suporte a operações globais).
+
+- Trabalho em fins de semana e sobreaviso (on-call) de forma rotativa.
+
+- Viagens ocasionais para outros escritórios da Belmont Global podem ser necessárias.
+
+Requisitos e Perfil Desejado
+
+Experiência Profissional e Histórico
+
+Indispensáveis:
+
+- 5+ anos de experiência em suporte operacional de rede ou TI, idealmente em ambientes orientados a chamados (tickets) e governados por processos rígidos.
+
+- Experiência comprovada na administração de regras de firewall e solicitações de acesso em ambiente de produção contínua.
+
+- Rigor e atenção aos detalhes para seguir fielmente os processos de gestão de mudanças e políticas de segurança.
+
+- Facilidade para gerenciar alto volume de chamados e priorizar demandas com foco no cumprimento de SLAs.
+
+- Boas habilidades de comunicação escrita e verbal para interagir com times e stakeholders globais.
+
+Diferenciais (Nice to Have):
+
+- Experiência prévia em hedge funds, gestoras de ativos ou no segmento de tecnologia para o mercado financeiro.
+
+- Vivência em ambientes altamente regulados e orientados a compliance.
+
+- Experiência em modelos de suporte global e contínuo (follow-the-sun).
+
+Habilidades Técnicas e Certificações
+
+Indispensáveis:
+
+- Administração de regras de firewall Palo Alto NGFW via Panorama.
+
+- Gestão de políticas e objetos no Palo Alto Strata Cloud Manager (SCM).
+
+- Administração de políticas, solicitações de acesso e diagnóstico básico no Zscaler ZIA e ZPA.
+
+- Gestão de incidentes, requisições e mudanças no ServiceNow.
+
+- Conhecimento de roteamento e comutação em nível CCNP, com sólidos fundamentos de rede: TCP/IP, DNS, VLANs e conceitos básicos de OSPF/BGP.
+
+- Diagnóstico básico utilizando ferramentas como ping, traceroute e captura de pacotes.
+
+- Familiaridade com ferramentas de monitoramento e alerta baseadas em SNMP, com interesse em elevar a maturidade da visibilidade da rede.
+
+- Capacidade de ler e interpretar logs de firewall e capturas básicas de pacotes para suporte ao diagnóstico de falhas.
+
+Diferenciais (Nice to Have):
+
+- Certificação CCNA ou equivalente.
+
+- Certificação Palo Alto PCNSA/PCNSE (ou em processo de certificação).
+
+- Experiência com comutadores e roteadores Cisco (IOS/NX-OS).
+
+- Contato com ferramentas de monitoramento como LogicMonitor.
+
+- Conhecimento básico em automação ou scripting (ex: Python).
+
+- Noções fundamentais de arquitetura de rede em nuvem (AWS).
+
+Competências e Atitudes
+
+- Perfil proativo e self-starter: busca identificar e propor melhorias em processos, ferramentas e monitoramento, em vez de apenas responder a chamados.
+
+- Abordagem metodológica e orientada a processos, com alta precisão técnica.
+
+- Compromisso em seguir procedimentos de segurança e mudanças rigorosamente sem desvios.
+
+- Calma e organização para gerenciar picos e volumes elevados de solicitações.
+
+- Sentimento de dono (ownership): assume a responsabilidade total dos chamados até a sua efetiva resolução.
+
+- Excelente comunicação interpessoal e forte espírito de equipe para atuar com colegas em diferentes fusos horários.
+
+- Disposição contínua para aprendizado e evolução técnica ao longo do tempo.

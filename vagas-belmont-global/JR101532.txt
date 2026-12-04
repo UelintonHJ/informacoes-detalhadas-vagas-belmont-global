@@ -1,0 +1,63 @@
+Descrição da Vaga
+
+Sobre a Posição
+
+Como Lead Developer, você será responsável por liderar e evoluir os serviços da plataforma principal que alimentam nossos produtos baseados em Inteligência Artificial. Você irá projetar e construir APIs prontas para produção, pipelines de extração e enriquecimento de dados baseados em LLMs e fluxos de agentes (agentic workflows) — garantindo que sejam confiáveis, eficientes e escaláveis.
+
+Você trabalhará em colaboração direta com engenheiros de IA, desenvolvedores front-end e stakeholders de produto para transformar casos de uso do mercado de investimentos em soluções de back-end robustas.
+
+Esta oportunidade é ideal para um engenheiro que combine profundo domínio em Python com experiência prática no desenvolvimento de aplicações orientadas a LLMs, e que se destaque em um ambiente dinâmico e focado em produto.
+
+Principais Responsabilidades
+
+- Projetar, desenvolver e manter serviços de back-end e APIs RESTful utilizando Python e FastAPI, atendendo a consumidores internos e externos.
+
+- Construir e otimizar pipelines baseados em LLMs para extração, sumarização e classificação de informações a partir de diversas fontes de dados.
+
+- Desenvolver e manter fluxos de IA baseados em agentes utilizando LangGraph, incluindo orquestração de ferramentas, cadeias de raciocínio multietapas e loops de realimentação (feedback loops).
+
+- Evoluir e operar a camada de servidores MCP (FastMCP), permitindo a integração fluida de capacidades de IA em ferramentas e fluxos de trabalho de terceiros.
+
+- Projetar e manter modelos de dados e padrões de consulta no MongoDB Atlas, explorando tanto o banco de dados documental quanto suas funcionalidades de vector store para pipelines de RAG.
+
+- Construir e gerenciar pipelines de processamento e agendamento de dados utilizando Apache Airflow, implantados em AWS EKS.
+
+- Colaborar com engenheiros front-end na definição de contratos de API claros e bem documentados, garantindo um fluxo de dados eficiente.
+
+- Implementar estratégias robustas de testes (unitários, integração e ponta a ponta) e contribuir com os pipelines de CI/CD para implantações automatizadas e seguras.
+
+- Participar ativamente de cerimônias ágeis, revisões de código (code reviews) e discussões de arquitetura, impulsionando uma cultura de excelência em engenharia.
+
+- Monitorar, diagnosticar e aprimorar a confiabilidade e a performance de todo o sistema na plataforma.
+
+Experiência e Requisitos
+
+- Tempo de Experiência: De 10 a 17 anos de experiência profissional em engenharia de software, com forte atuação em desenvolvimento back-end com Python.
+
+- Desenvolvimento com IA & LLMs: No mínimo 1 ano de experiência prática na criação de aplicações baseadas em LLMs, incluindo uma ou mais das seguintes áreas: Retrieval-Augmented Generation (RAG), sistemas baseados em agentes (ex: LangChain, LangGraph), extração de dados orientada a LLMs ou prompt engineering.
+
+- Domínio em Python: Sólido conhecimento em Python, incluindo frameworks assíncronos modernos (FastAPI ou equivalente). Profunda compreensão sobre empacotamento em Python, gerenciamento de dependências e boas práticas de código.
+
+- Bancos de Dados: Experiência com MongoDB ou bancos de dados documentais similares. Familiaridade com vector stores e busca vetorial por embeddings é altamente desejável.
+
+- Nuvem & Infraestrutura: Experiência prática com serviços AWS, conteinerização (Docker, Kubernetes/EKS) e ferramentas de orquestração como Apache Airflow.
+
+- Design de APIs: Capacidade comprovada de projetar, construir e documentar APIs RESTful limpas, versionadas e prontas para ambiente de produção.
+
+- Práticas de Engenharia de Software: Domínio de controle de versão (Git), frameworks de teste (pytest, etc.), pipelines de CI/CD e metodologias ágeis de desenvolvimento.
+
+- Comunicação: Habilidade para articular decisões técnicas com clareza, tanto para interlocutores técnicos quanto para stakeholders de negócios.
+
+Diferenciais (Nice to Have)
+
+- Experiência com FastMCP ou com o ecossistema Model Context Protocol (MCP).
+
+- Familiaridade com LangGraph ou frameworks similares de orquestração de agentes.
+
+- Vivência no processamento de dados não estruturados vindos de múltiplas fontes (PDFs, áudios, plataformas de mensagem).
+
+- Compreensão sobre mercado de capitais, fluxos de pesquisa de investimentos (investment research) ou dados financeiros.
+
+- Experiência com ferramentas de observabilidade e monitoramento (ex: DataDog, Prometheus, Grafana).
+
+- Formação superior em Ciência da Computação, Engenharia de Software ou áreas correlatas (ou experiência prática equivalente).

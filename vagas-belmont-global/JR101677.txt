@@ -1,0 +1,126 @@
+Descrição da Vaga
+
+O Departamento
+
+A área de HR Services é responsável pelos sistemas, processos e dados que sustentam a função global de Recursos Humanos da empresa. Isso inclui todo o ecossistema tecnológico de RH — o Workday, em conjunto com plataformas como Phenom e Peoplefluent, além das capacidades de automação e Inteligência Artificial que estão sendo desenvolvidas em torno deles —, bem como o suporte operacional diário oferecido a colaboradores e gestores em toda a organização.
+
+A área trabalha em estreita colaboração com as equipes de HR Information Systems (HRIS), People Analytics e Finance Systems (proprietária das integrações), além dos times de Tecnologia, Finanças e funções de controle da empresa.
+
+A posição está sediada em Bangalore, atuando ao lado da equipe local de HRIS e em sinergia com os times de RH nos escritórios internacionais da empresa. A rotina exige uma sobreposição consistente de horário com o escritório de Londres, além de flexibilidade pontual durante grandes lançamentos de sistemas (go-lives) e ciclos estratégicos do calendário anual de RH.
+
+Objetivo da Posição
+
+Buscamos um profissional para liderar e expandir as capacidades de automação e IA do nosso departamento de Recursos Humanos.
+
+O RH da Belmont Global opera sobre a plataforma Workday integrada a um conjunto de sistemas especializados. Embora essas ferramentas executem processos robustos, ainda existe um volume significativo de tarefas manuais em torno delas — nas lacunas entre sistemas, em planilhas e em etapas operacionais repetitivas. O objetivo principal desta função é eliminar essas lacunas.
+
+O escopo de atuação abrange todas as áreas de RH com processos passíveis de otimização: Operações de RH, Atração de Talentos (Talent Acquisition), Remuneração (Reward), HR Business Partnering, Folha de Pagamento e Relações Trabalhistas (Employee Relations). Além disso, o impacto estende-se a toda a empresa, já que as soluções criadas serão utilizadas diretamente por colaboradores e gestores em ferramentas de self-service, ou por áreas dependentes dos dados de RH para processos subsequentes. Tornar essas jornadas mais ágeis, claras e autônomas é parte fundamental do papel.
+
+Você trabalhará diretamente com as pessoas que vivenciam os gargalos operacionais, identificará o que não deveria ser manual, desenvolverá a solução técnica e disponibilizará informações de alto valor para os tomadores de decisão. Desde o primeiro dia, você terá autonomia sobre os projetos, contando com todo o suporte necessário para executá-los com excelência.
+
+Adicionalmente, você desenvolverá um conhecimento profundo sobre o Workday: a empresa financiará seus treinamentos oficiais na plataforma — incluindo certificações, quando aplicável — e garantirá o tempo necessário para a sua especialização técnica. A vaga oferece visão holística sobre a função de RH, exposição por meio de parcerias com os times de Finanças e Tecnologia, e uma trilha clara de evolução em carreiras de tecnologia de RH, sistemas ou engenharia de dados.
+
+Esta oportunidade é ideal para profissionais com até dois anos de experiência (incluindo estágios e projetos acadêmicos de relevância) no desenvolvimento de automações, ferramentas ou relatórios, com formação técnica em instituições de ponta e interesse em se especializar em tecnologia aplicada a RH.
+
+Principais Responsabilidades
+
+Ferramentas de Automação e IA
+
+- Construir automações para eliminar tarefas manuais e repetitivas nos processos de RH — como movimentações de pessoal (joiners & leavers), ciclos de relatórios, fluxos de aprovação, checagens de dados e emissão de documentos.
+
+- Desenvolver ferramentas baseadas em IA para uso diário da equipe de RH — incluindo soluções para busca rápida em políticas e documentos, sumarização de dados e triagem automatizada de chamados.
+
+- Mapear oportunidades de otimização junto aos times globais de RH, priorizando iniciativas com base na redução de esforço manual e mitigação de riscos.
+
+- Garantir a manutenção contínua das soluções, monitorando execuções, tratando falhas e ajustando ferramentas sempre que houver mudanças em sistemas de origem (upstream).
+
+Autoatendimento de Colaboradores e Gestores (Self-Service)
+
+- Aprimorar a experiência de autoatendimento, simplificando jornadas, reduzindo etapas operacionais e eliminando pontos de retenção.
+
+- Criar ferramentas de resposta direta para dúvidas frequentes de gestores e colaboradores, reduzindo o volume de chamados operacionais.
+
+- Assegurar a padronização e eficiência do autoatendimento para colaboradores em todas as regiões, contemplando também cenários e exceções não padronizadas.
+
+Relatórios e Dashboards
+
+- Desenvolver e manter dashboards que ofereçam à liderança e às equipes de RH uma visão clara, centralizada e atualizada dos seus dados.
+
+- Suportar ciclos de relatórios recorrentes e atender a demandas analíticas ad-hoc.
+
+- Investigar e resolver as causas raiz de inconsistências em dados, atuando na origem do problema e não apenas no sintoma.
+
+Workday e Ecossistema de Sistemas de RH
+
+- Dominar a configuração e relatórios no Workday, assumindo demandas progressivas no sistema — base essencial para compreender a arquitetura a ser automatizada.
+
+- Colaborar com a equipe de HRIS em parametrizações internas de plataformas e com o time de Finance Systems quando as automações envolverem integrações de sistemas.
+
+- Desenvolver soluções alinhadas aos padrões de arquitetura, segurança e documentação da firma, com mentoria do líder de Governança e Arquitetura de HRIS.
+
+- Elaborar documentações técnicas claras e detalhadas, garantindo a perenidade das soluções desenvolvidas.
+
+Integração e Comunicação
+
+- Atuar como ponte de comunicação entre as equipes de RH e os times técnicos, alinhando necessidades operacionais a viabilidades tecnológicas.
+
+- Explicar com clareza a funcionalidade das ferramentas, seus limites de atuação e os pontos onde a decisão humana permanece indispensável.
+
+- Reportar previamente qualquer iniciativa que envolva o tratamento inédito de dados pessoais ou a substituição de julgamento humano em processos críticos.
+
+Requisitos e Perfil Desejado
+
+Procuramos profissionais com até dois anos de experiência relevante (incluindo estágios) e capacidade comprovada de construir e explicar soluções funcionais. A experiência pode ter sido adquirida no ambiente corporativo ou em projetos acadêmicos de destaque.
+
+Experiência e Formação
+
+Indispensáveis:
+
+- Experiência prática comprovada no desenvolvimento de automações ou ferramentas auxiliadas por IA (via scripts, workflows, agentes, chatbots ou protótipos funcionais).
+
+- Domínio de programação em Python e conhecimentos práticos de SQL.
+
+- Vivência no tratamento de dados: higienização, cruzamento de bases, visualização e identificação proativa de inconsistências numéricas.
+- Graduação concluída em Ciência da Computação, Engenharia de Software ou áreas técnicas correlatas.
+
+Diferenciais (Nice to Have):
+
+- Formação em instituições acadêmicas de primeira linha.
+
+- Qualquer exposição prévia ao Workday ou outros sistemas ERP de RH.
+
+- Experiência com plataformas de automação ou orquestração de workflows.
+
+- Experiência na construção de soluções com modelos de linguagem (LLMs), como ferramentas de busca documental (RAG) ou QA.
+
+- Construção de dashboards em Power BI ou ferramentas equivalentes.
+
+- Compreensão de arquitetura de APIs e troca de dados entre sistemas.
+
+- Vivência prévia em equipes de RH, Gestão de Pessoas ou Serviços Compartilhados.
+
+- Conhecimento sobre diretrizes de proteção de dados pessoais (como a LGPD e regulamentações internacionais).
+
+Habilidades Técnicas e Comportamentais
+
+Indispensáveis:
+
+- Habilidade para traduzir conceitos técnicos para interlocutores leigos.
+
+- Alto nível de precisão e rigor analítico (dados de RH impactam remuneração e acessos, exigindo conferência rigorosa).
+
+- Capacidade de atuação autônoma e proatividade para identificar demandas e propor soluções.
+
+- Habilidade para documentar projetos em padrões que permitam a continuidade por outros membros da equipe.
+
+- Bom senso, maturidade e total discrição no manuseio de informações confidenciais.
+
+- Fluência escrita e verbal na língua inglesa.
+
+Diferenciais (Nice to Have):
+
+- Experiência no levantamento de requisitos com usuários finais.
+
+- Interesse no estudo de metodologias de avaliação e aplicação responsável de ferramentas de IA.
+
+- Vivência de trabalho colaborativo com equipes multiculturais e em diferentes fusos horários.

@@ -1,0 +1,118 @@
+
+Descrição da Vaga
+
+Atribuições Principais
+
+Nível 1: Suporte a Portfolio Managers & Front Office (Foco Prioritário)
+
+Mandato: Atuar como um parceiro de tecnologia de confiança para os Portfolio Managers e suas equipes (pods), principalmente em Londres, oferecendo suporte de altíssimo padrão (white-glove) presencial e remoto — mantendo o mesmo nível de excelência para usuários em outros hubs globais sob o modelo de atendimento contínuo (follow-the-sun).
+
+- Atuar como principal parceiro tecnológico de Portfolio Managers e usuários de front-office, garantindo produtividade ininterrupta e uma experiência sem atritos.
+
+- Prestar suporte de alto padrão (white-glove) presencial e remoto para PMs e suas equipes, resolvendo problemas com extrema agilidade e tolerância zero para pendências não solucionadas durante o horário de pregão.
+
+- Exercer discrição absoluta no manuseio de informações confidenciais de negociação e pessoal, interagindo com segurança e credibilidade junto aos executivos seniores de front-office.
+
+- Fornecer suporte especializado para terminais Bloomberg, plataformas de dados de mercado, OMS e todas as aplicações críticas de trading utilizadas pelos pods de PMs.
+
+- Gerenciar proativamente a saúde e a performance das estações de trabalho dos PMs, estruturas de múltiplos monitores e todos os endpoints de front-office, eliminando falhas antes que elas ocorram.
+
+- Coordenar ações em estreita alinhamento com o Desktop Lead, a equipe de Londres e os times globais de TI, assegurando padrões consistentes, comunicação proativa e entregas integradas em todas as regiões.
+
+- Registrar e gerenciar todas as interações no ServiceNow, garantindo prestação de contas, cumprimento de SLAs e melhoria contínua dos serviços com base em dados.
+
+Nível 2: Suporte Global de Desktop, Computação do Usuário Final (EUC) & Escalonamento
+
+Mandato: Entregar suporte confiável e de alta qualidade em desktop e End-User Computing (EUC) para os usuários de Londres e, via modelo follow-the-sun, para os demais hubs globais — tratando chamados escalados e contribuindo com a equipe global de suporte e seus projetos.
+
+- Aplicar rigorosamente os processos e padrões globais de suporte da empresa, atuando em sintonia com os times de Londres e demais escritórios internacionais.
+
+- Participar do modelo global de suporte follow-the-sun, atendendo usuários de outros hubs e realizando transições de chamados (handovers) detalhadas e bem documentadas entre regiões.
+
+- Integrar a escala de sobreaviso (on-call) aos finais de semana, prestando suporte fora do expediente corporativo para incidentes urgentes, seguindo os fluxos formais de escalonamento.
+
+- Dedicado a assimilar a cultura e o ambiente da Belmont Global e suas exigências de excelência antes de buscar atuação autônoma — adotando as práticas consolidadas e comprovadas da empresa em vez de tentar alterá-las.
+
+- Atuar como ponto de escalonamento para problemas complexos de desktop e EUC, direcionando ao Desktop Lead quando necessário e colaborando com os times de infraestrutura, redes e segurança para garantir a resolução de ponta a ponta.
+
+- Contribuir para a análise de causa raiz (Root Cause Analysis) e implementação de ações corretivas definitivas para eliminar reincidências de incidentes.
+
+- Prestar suporte amplo de desktop a todo o escritório de Londres além da comunidade de PMs, garantindo um padrão elevado de atendimento a todos os colaboradores.
+
+- Trabalhar em colaboração direta com os colegas de equipe, promovendo o compartilhamento de conhecimento, cobertura mútua e engajamento proativo com o time global.
+
+- Contribuir para iniciativas de EUC e projetos de infraestrutura, incluindo atualizações da plataforma Windows, melhorias na gestão de endpoints e aprimoramento de ferramentas.
+
+- Manter rigor no gerenciamento de incidentes e requisições no ServiceNow, assegurando o cumprimento dos SLAs e a qualidade do registro dos chamados.
+
+- Utilizar ferramentas de automação e monitoramento de endpoints para migrar a postura do time de um modelo reativo para uma atuação proativa de remediação.
+
+- Adotar ativamente as ferramentas de IA disponibilizadas pela empresa para otimizar a eficiência do suporte, acelerar a resolução de incidentes e aprimorar a experiência do usuário final, compartilhando aprendizados práticos com a equipe global.
+
+- Construir relacionamentos de confiança com os stakeholders do escritório de Londres, posicionando a área de tecnologia como uma presença ágil, credenciada e de alta qualidade frente ao negócio.
+
+Requisitos e Experiência Profissional
+
+Experiência Profissional
+
+Indispensáveis:
+
+- No mínimo 3 anos de experiência em suporte de desktop no setor de serviços financeiros ou hedge funds, com histórico comprovado no atendimento a usuários de front-office ou mesas de operações (trading floor).
+
+- Experiência demonstrada no suporte direto a Portfolio Managers, traders ou lideranças de front-office em ambientes de negociação de alta pressão.
+
+- Capacidade comprovada de atuar com autonomia dentro da equipe — gerenciando próprias prioridades, tomando decisões fundamentadas e escalando adequadamente.
+
+- Vivência em modelos de suporte global ou follow-the-sun, colaborando entre diferentes fusos horários e compartilhando conhecimento com pares internacionais.
+
+- Experiência no suporte a usuários em ambientes de ritmo crítico e exigência elevada, com a discrição e o profissionalismo necessários para o contexto.
+
+Habilidades Técnicas
+
+Indispensáveis:
+
+- Experiência comprovada em suporte a mesas de operação e atendimento corporativo de alto nível (white-glove), idealmente em hedge funds ou bancos de investimento.
+
+- Excelentes habilidades de comunicação escrita e verbal, com capacidade de traduzir conceitos técnicos de forma clara para usuários seniores não técnicos.
+
+- Suporte em nível especialista para terminais Bloomberg, Refinitiv/LSEG e demais plataformas de dados de mercado e trading de front-office.
+
+- Conhecimento avançado em suporte a endpoints Microsoft Windows 11 e padrões corporativos de build.
+
+- Experiência no uso de ferramentas de IA e automação para ampliação de eficiência no suporte e aceleração da resolução de incidentes.
+
+- Rigor no gerenciamento de incidentes e SLAs via ServiceNow.
+
+- Administração de Active Directory, incluindo gestão de GPO e ciclo de vida de usuários.
+
+- Administração da suíte Microsoft 365 (Outlook, Teams, OneDrive e SharePoint).
+
+- Sólidos fundamentos de redes (WAN/LAN, DNS, DHCP, TCP/IP) e capacidade de diagnóstico de falhas.
+
+- Experiência no suporte a sistemas OMS, EMS e outras aplicações críticas de front-office.
+
+- Familiaridade com ferramentas de monitoramento de endpoints (ex: ControlUp) e estruturas de suporte baseadas em ITIL.
+
+- Compreensão de arquiteturas de geração de imagens, distribuição de software e gestão de clientes (SCCM/Intune).
+
+Diferenciais (Nice to Have):
+
+- Certificações profissionais relevantes (ex: ITIL Foundation, Microsoft).
+
+Competências e Atitudes
+
+- Autonomia Operacional e Sentimento de Dono: gerencia a própria carga de trabalho e prioridades de forma autônoma dentro da estrutura global, sabendo o momento exato de atuar ou escalonar para o Desktop Lead.
+
+- Fit Cultural e Respeito aos Processos Estabelecidos: assimila a cultura da empresa e suas exigências, adaptando-se às metodologias consolidadas em vez de tentar redesenhá-las.
+
+- Responsabilidade Integral (Ownership Sem Exceções): assume o compromisso de ponta a ponta por todos os incidentes e pelo relacionamento com os PMs sob sua responsabilidade, garantindo resoluções definitivas.
+
+- Postura e Credibilidade com Lideranças de Front-Office: interage com executivos e Portfolio Managers com absoluta maturidade, fluência e profissionalismo, adaptando-se à formalidade exigida por cada situação.
+
+- Visão Comercial e Agilidade Intelectual: compreende que no mercado financeiro a produtividade do PM impacta diretamente o P&L da empresa, atuando com celeridade e raciocínio analítico afiado.
+
+- Foco em Resultados sob Pressão: mantém a calma e a autoridade técnica nos momentos de maior volatilidade (abertura de mercado, incidentes em tempo real), preservando a continuidade das operações.
+
+- Discrição Absoluta: opera com total sigilo em relação a estratégias de negociação, posições de portfólio e informações confidenciais de pessoal.
+
+- Espírito de Equipe e Colaboração Global: atua de forma integrada com a equipe de Londres e o time global, compartilhando conhecimentos, contextos e boas práticas no uso de novas tecnologias (como ferramentas de IA) para fortalecer o ecossistema da empresa.

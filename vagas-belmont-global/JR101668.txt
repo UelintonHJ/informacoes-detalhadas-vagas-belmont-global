@@ -1,109 +1,115 @@
-Description
+Descrição da Vaga
 
-The Team
+A Equipe
 
-The Information Security Team is responsible for protecting the company’s infrastructure, intellectual property and digital assets. The team has a broad scope of responsibilities and tackles projects in different security verticals (IAM, GRC, Cloud Security, Application Security, Detection and Response, etc.)
+A equipe de Segurança da Informação é responsável por proteger a infraestrutura, a propriedade intelectual e os ativos digitais da empresa. O time possui um amplo escopo de responsabilidades e lidera projetos em diversas verticais de segurança (IAM, GRC, Cloud Security, Application Security, Detecção e Resposta, entre outras).
 
-The Security Operations capabilities will be continuously improved so there is a requirement to build new and improve existing capabilities, not just operate and run the existing tools, processes and services.
+As capacidades de Operações de Segurança (SecOps) passam por constante evolução, exigindo a criação de novas frentes e o aprimoramento das estruturas existentes — indo além da mera operação de ferramentas, processos e serviços atuais.
 
-The Role
+Sobre a Posição
 
-The Security Operations Senior Engineer is a senior in-house position within Brevan Howard’s hybrid SOC, accountable for the end-to-end management of security incidents, proactive threat hunting, and the ongoing maturity of the firm’s Security Operations Programme. Operating across SIEM, SOAR, EDR, and cloud environments, the engineer is expected to bring both analytical depth and technical breadth — including cloud security (AWS/GCP), scripting, and IaC tooling — to a high-trust, low-latency trading environment.
+A posição de Security Operations Senior Engineer é uma função sênior interna no SOC híbrido da Belmont Global, sendo responsável pela gestão de ponta a ponta de incidentes de segurança, threat hunting proativo e pela maturidade contínua do Programa de Operações de Segurança da empresa. Atuando em ambientes SIEM, SOAR, EDR e nuvem, espera-se que o engenheiro traga profundidade analítica e amplitude técnica — incluindo cloud security (AWS/GCP), scripting e ferramentas de IaC — para um ambiente de trading de alta confiança e baixa latência.
 
-The role focuses on independent, high-judgement investigation of escalated threats across endpoint, cloud, and identity attack surfaces. They are expected to operate with a high degree of autonomy, own escalated cases, and contribute directly to improving the organisation’s detection and response capabilities in a demanding, high-performance, low-latency regulated financial environment. Where an MSP or more junior SOC analyst is involved, they must collaborate effectively and provide appropriate feedback for improvement.
+O foco da função é a investigação autônoma e de alto nível de discernimento sobre ameaças escaladas em superfícies de ataque de endpoints, nuvem e identidade. O profissional atuará com elevado grau de autonomia, assumindo a liderança de casos complexos e contribuindo diretamente para o fortalecimento das capacidades de detecção e resposta da organização em um mercado financeiro regulado, altamente exigente e de alta performance. 
 
-- Lead triage, investigation, and response for incidents across trading infrastructure, endpoints, cloud environments (AWS/GCP), and identity platforms
+Quando houver envolvimento de MSPs ou analistas de SOC mais juniores, deverá colaborar de forma eficiente, fornecendo orientações e feedbacks adequados para o desenvolvimento técnico do time.
 
-- Own complex incident response end-to-end: scoping, containment, forensic analysis, eradication, recovery, and post-incident review
+Principais Atribuições e Responsabilidades
 
-- Perform advanced threat analysis and multi-source correlation across SIEM, EDR, SOAR, and cloud telemetry to identify sophisticated attack patterns
+- Liderar a triagem, investigação e resposta a incidentes na infraestrutura de trading, endpoints, ambientes em nuvem (AWS/GCP) e plataformas de identidade.
 
-- Design, build, and continuously tune detection rules, use cases, and SOAR playbooks; manage rule lifecycle via version-controlled repositories (GitHub/Terraform)
+- Assumir a responsabilidade de ponta a ponta pela resposta a incidentes complexos: escopo, contenção, análise forense, erradicação, recuperação e revisão pós-incidente (post-incident review).
 
-- Own and drive vulnerability management programme outcomes, including prioritisation, remediation tracking, and integration with threat intelligence
+- Realizar análise avançada de ameaças e correlação de múltiplas fontes em SIEM, EDR, SOAR e telemetria em nuvem para identificar padrões de ataque sofisticados.
 
-- Author and maintain advanced incident response playbooks, threat models, and response procedures; lead tabletop exercises where required
+- Projetar, criar e ajustar continuamente regras de detecção, casos de uso e playbooks de SOAR; gerenciar o ciclo de vida das regras por meio de repositórios com controle de versão (GitHub/Terraform).
 
-- Conduct deep-dive log analysis and forensic investigation across endpoint, cloud (AWS/GCP), application, and network telemetry
+- Liderar e direcionar os resultados do programa de gestão de vulnerabilidades, incluindo priorização, rastreamento de remediações e integração com inteligência de ameaças (threat intelligence).
 
-- Lead proactive threat hunting initiatives using hypothesis-driven methodologies, leveraging EDR, SIEM, and threat intelligence feeds
+- Elaborar e manter playbooks avançados de resposta a incidentes, modelos de ameaças e procedimentos de resposta; conduzir exercícios simulados (tabletop) quando necessário.
 
-- Produce high-quality incident reports, executive-level summaries, and lessons-learned documentation suitable for senior stakeholders
+- Realizar análise aprofundada de logs e investigações forenses em telemetrias de endpoints, nuvem (AWS/GCP), aplicações e redes.
 
-- Develop, maintain, operate and manage relevant security services and tools
+- Liderar iniciativas proativas de threat hunting utilizando metodologias baseadas em hipóteses, alavancando EDR, SIEM e feeds de inteligência de ameaças.
 
-Work Experience
+- Produzir relatórios de incidentes de alta qualidade, resumos executivos e documentações de lições aprendidas adequados para apresentação a stakeholders sêniores.
 
-Essential
+- Desenvolver, manter e gerenciar os serviços e ferramentas de segurança relevantes.
 
-- Proven hands-on experience with SIEM platforms (e.g. Splunk, Sentinel, Exabeam) including query development, dashboarding, and alert tuning
+Requisitos e Experiência Profissional
 
-- Detection engineering experience: authoring, testing, and lifecycle management of detection logic across SIEM and EDR platforms
+Experiência Profissional
 
-- Experience detecting and investigating insider threats, abnormal user behaviour, and identity-based attacks using UEBA and related tooling
+Indispensáveis:
 
-- Significant experience owning escalated security incident response end-to-end: triage, scoping, containment, forensic analysis, eradication, recovery, and post-incident review
+- Experiência prática comprovada com plataformas SIEM (ex: Splunk, Sentinel, Exabeam), incluindo desenvolvimento de consultas (queries), criação de dashboards e ajuste finos de alertas.
 
-- Background in an in-house SOC or dedicated incident response function at Tier 2 or above; experience on the client side rather than MSSP preferred
+- Experiência em engenharia de detecção (detection engineering): criação, testes e gestão do ciclo de vida de lógicas de detecção em plataformas SIEM e EDR.
 
-Desirable
+- Experiência na detecção e investigação de ameaças internas (insider threats), comportamentos anômalos de usuários e ataques baseados em identidade utilizando ferramentas de UEBA e correlatas.
 
-- Background in financial services, trading firms, or other high-value, low-latency data environments
+- Experiência significativa na liderança e condução de resposta a incidentes de segurança escalados de ponta a ponta: triagem, escopo, contenção, análise forense, erradicação, recuperação e análise pós-incidente.
 
-- Experience with data loss prevention (DLP), information protection controls, and insider risk programmes
+- Histórico de atuação em SOC interno ou função dedicada de resposta a incidentes em nível Nível 2 (Tier 2) ou superior; preferência por experiência corporativa interna (client-side) em vez de provedores MSSP.
 
-- Experience working in small, high-trust security teams
+Diferenciais (Nice to Have):
 
-- Led or contributed to structured threat hunting programmes using hypothesis-driven or TTP-based methodologies (e.g. MITRE ATT&CK)
+- Experiência no setor de serviços financeiros, empresas de trading ou outros ambientes de dados de alto valor e baixa latência.
 
-Technical Skills
+- Vivência com prevenção de perda de dados (DLP), controles de proteção da informação e programas de risco interno.
 
-Essential
+- Experiência em equipes de segurança enxutas e de alta confiança.
 
-- Strong scripting and automation capability (Python, PowerShell) for rapid response, tooling development, and workflow automation via SOAR
+- Liderança ou contribuição em programas estruturados de threat hunting utilizando metodologias orientadas a hipóteses ou TTPs (ex: MITRE ATT&CK).
 
-- Deep alert investigation and incident response capability; comfortable leading multi-stream investigations autonomously
+Habilidades Técnicas
 
-- Advanced EDR proficiency (e.g. CrowdStrike Falcon, SentinelOne, Defender for Endpoint) including policy management, telemetry analysis, and response actions
+Indispensáveis:
 
-- Strong understanding of Windows internals, Entra ID, and enterprise security architecture including AD, Group Policy, and identity attack paths
+- Sólida capacidade de scripting e automação (Python, PowerShell) para resposta rápida, desenvolvimento de ferramentas e automação de fluxos de trabalho via SOAR.
 
-- Solid grounding in endpoint and identity-focused security: EDR, IAM, MFA, PAM, and privileged access controls
+- Profunda capacidade de investigação de alertas e resposta a incidentes, demonstrando segurança para liderar investigações simultâneas de forma autônoma.
 
-- Hands-on cloud security experience across AWS and/or GCP: understanding of cloud-native logging, IAM, security services (e.g. GuardDuty, Security Command Center), and attack patterns specific to cloud workloads
+- Domínio avançado de EDR (ex: CrowdStrike Falcon, SentinelOne, Defender for Endpoint), incluindo gestão de políticas, análise de telemetria e ações de resposta.
 
-- Working knowledge of network security fundamentals; ability to analyse packet captures, NetFlow, and proxy logs as part of broader investigations
+- Profundo conhecimento da arquitetura interna do Windows (Windows internals), Entra ID e arquitetura de segurança corporativa, incluindo Active Directory, Diretivas de Grupo (GPO) e caminhos de ataque a identidades.
 
-- Practical experience consuming and applying threat intelligence (STIX/TAXII, TIPs, OSINT) to enrich investigations and inform detection logic
+- Base sólida em segurança focada em endpoints e identidades: EDR, IAM, MFA, PAM e controles de acessos privilegiados.
 
-- Hands-on experience with vulnerability management solutions (e.g. Tenable, Qualys, Rapid7); able to own prioritisation, remediation tracking, and risk reporting
+- Experiência prática com segurança em nuvem na AWS e/ou GCP: compreensão de logging nativo de nuvem, IAM, serviços de segurança (ex: GuardDuty, Security Command Center) e padrões de ataque específicos para cargas de trabalho em nuvem.
 
-Desirable
+- Conhecimento prático dos fundamentos de segurança de redes; capacidade de analisar captura de pacotes, NetFlow e logs de proxy como parte de investigações amplas.
 
-- Experience building and operating SOAR playbooks and automation workflows (e.g. Palo Alto XSOAR, Splunk SOAR, Tines)
+- Experiência prática no consumo e aplicação de inteligência de ameaças (STIX/TAXII, TIPs, OSINT) para enriquecer investigações e fundamentar lógicas de detecção.
 
-- CSPM experience (e.g. Wiz, Prisma Cloud, AWS Security Hub) including misconfiguration detection and cloud posture remediation
+- Experiência prática com soluções de gestão de vulnerabilidades (ex: Tenable, Qualys, Rapid7); capacidade de assumir a priorização, o acompanhamento de remediações e os relatórios de risco.
 
-- Experience integrating vulnerability management data into SIEM or SOAR workflows for automated prioritisation and remediation tracking
+Diferenciais (Nice to Have):
 
-- Familiarity with offensive security techniques and penetration testing outputs; able to contextualise findings and drive remediation prioritisation
+- Experiência na construção e operação de playbooks de SOAR e fluxos de automação (ex: Palo Alto XSOAR, Splunk SOAR, Tines).
 
-- Exposure to Red/Purple Team activity and structured adversary emulation exercises
+- Experiência em CSPM (ex: Wiz, Prisma Cloud, AWS Security Hub), incluindo detecção de falhas de configuração e remediação de postura em nuvem.
 
-- Experience with infrastructure-as-code and version control tooling (Terraform, GitHub) to manage and deploy security configurations at scale
+- Experiência na integração de dados de gestão de vulnerabilidades aos fluxos de SIEM ou SOAR para priorização automatizada e acompanhamento de remediações.
 
-Key Competencies
+- Familiaridade com técnicas de segurança ofensiva e resultados de testes de intrusão (pentests), com capacidade de contextualizar achados e orientar a priorização de correções.
 
-Essential
+- Vivência com atividades de Red/Purple Team e exercícios estruturados de simulação de adversários.
 
-- High signal-to-noise judgement; able to rapidly prioritise and contextualise alerts without over-escalating or under-triaging
+- Experiência com Infraestrutura como Código (IaC) e ferramentas de controle de versão (Terraform, GitHub) para gerenciar e implantar configurações de segurança em escala.
 
-- High degree of discretion and data sensitivity awareness, commensurate with operating in a regulated financial services environment
+Competências Executivas e Atitudes
 
-- Clear, concise communication under pressure; able to produce executive-level incident summaries as well as technical deep-dives for engineering peers
+Indispensáveis:
 
-- Pragmatic, risk-based approach to security decision-making; understands the trade-offs between security posture and business continuity in a trading environment
+- Elevado senso crítico de sinal-ruído: capacidade de priorizar e contextualizar alertas com rapidez, evitando tanto o escalonamento excessivo quanto a falta de triagem (under-triaging).
 
-- Comfortable operating autonomously on escalated cases with minimal process overhead; self-directing and outcome-focused
+- Alto grau de discrição e sensibilidade no tratamento de dados, condizente com a atuação em um ambiente de serviços financeiros altamente regulado.
 
-- Strong collaborative instinct; willing to mentor junior analysts and contribute to broader team capability, whilst maintaining individual delivery at senior level
+- Comunicação clara e concisa sob pressão: habilidade para elaborar resumos executivos de incidentes para a alta liderança, bem como análises técnicas aprofundadas para equipes de engenharia.
+
+- Abordagem pragmática e baseada em risco para a tomada de decisões de segurança; compreensão dos equilíbrios necessários entre postura de segurança e continuidade dos negócios em um ambiente de trading.
+
+- Autonomia operacional: desenvoltura para atuar de forma autônoma em casos escalados com o mínimo de sobrecarga de processos (overhead); perfil autodidata e focado em entregas.
+
+- Forte instinto colaborativo: disposição para mentorar analistas juniores e agregar valor às capacidades gerais da equipe, mantendo simultaneamente a alta performance de suas entregas individuais em nível sênior.

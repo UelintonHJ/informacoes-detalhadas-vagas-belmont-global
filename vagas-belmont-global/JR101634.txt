@@ -41,16 +41,20 @@ Atuação Geral no Hub:
 Exemplos de Atividades e Aprendizados por Área:
 
 Compras (Procurement):
+
     - Gestão administrativa de contratos de fornecedores no Workday e suporte a projetos rotineiros de suprimentos.
 
 Folha de Pagamento (Payroll):
+
     - Suporte na revisão de integrações da folha, fechamentos mensais e auditorias de rotina.
 
 Jurídico (Legal):
+
     - Suporte ao gerenciamento jurídico e onboarding de fornecedores no sistema BrightFlag (gestão de pagamentos e fornecedores jurídicos).
     - Apoio na estruturação e criação de novos fundos e entidades corporativas.
 
 Contas a Pagar & Operações Financeiras (AP & Finance Ops):
+
     - Lançamento e ajuste de faturas de fornecedores na plataforma Zip, incluindo enquadramento tributário e alçadas de aprovação.
     - Execução de rotinas de liquidação, rateio de custos e atualização do status de comprovantes de pagamento.
     - Apoio em conciliações bancárias, cronogramas de amortização de despesas antecipadas e monitoramento de alertas do sistema.
@@ -58,6 +62,7 @@ Contas a Pagar & Operações Financeiras (AP & Finance Ops):
     - Suporte ao fechamento contábil mensal (month-end close), incluindo conciliação de lançamentos, ajustes e atualização de status de períodos do razão contábil.
 
 FP&A (Planejamento e Análise Financeira):
+
     - Manutenção de planilhas de headcount e planejamento de custos no Adaptive, além da preparação da carga de dados mensal da folha.
     - Suporte a análises explicativas de orçamento (forecast bridging), acompanhamento de orçado versus realizado (forecast vs. actuals) e análise de variações.
     - Elaboração de pacotes de relatórios gerenciais e suporte a testes de homologação de usuários (UAT) antes do lançamento de novos sistemas.

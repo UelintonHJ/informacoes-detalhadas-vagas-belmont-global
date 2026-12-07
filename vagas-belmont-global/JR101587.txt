@@ -28,6 +28,7 @@ O objetivo do nosso programa de estágio de verão é efetivar os estagiários d
 Requisitos e Qualificações
 
 - Estudante no penúltimo ano de graduação, 1º ano de mestrado ou doutorado em uma universidade reconhecida — com conclusão prevista até julho de 2028.
+
 - Forte capacidade matemática, quantitativa e de resolução de problemas, além de domínio de ferramentas técnicas (Excel, VBA, R, técnicas de IA e ML).
 
 - Interesse e paixão pelo mercado financeiro, operações (trading) e produtos financeiros.
